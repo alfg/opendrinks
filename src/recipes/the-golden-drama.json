@@ -1,0 +1,57 @@
+{
+    "name": "The Golden Drama",
+    "description": "A bright, golden whisky cocktail with fresh-pressed pineapple, a hint of ginger, lemon and a pinch of salt. The name hides a 'dram' of whisky.",
+    "github": "rspraneeth",
+    "ingredients": [
+        {
+            "quantity": "2",
+            "measure": "oz",
+            "ingredient": "whisky (Glenfiddich 12 or any single malt)"
+        },
+        {
+            "quantity": "4",
+            "measure": "oz",
+            "ingredient": "fresh-pressed pineapple juice"
+        },
+        {
+            "quantity": "1",
+            "measure": "thin slice",
+            "ingredient": "fresh ginger (pressed with the pineapple)"
+        },
+        {
+            "quantity": "",
+            "measure": "few drops",
+            "ingredient": "lemon juice"
+        },
+        {
+            "quantity": "1",
+            "measure": "pinch",
+            "ingredient": "salt"
+        },
+        {
+            "quantity": "",
+            "measure": "",
+            "ingredient": "ice cubes"
+        }
+    ],
+    "directions": [
+        "Juice fresh pineapple with a thin slice of ginger in a cold press juicer.",
+        "Fill a rocks glass with ice cubes.",
+        "Add the whisky and 4 oz of the pineapple-ginger juice.",
+        "Add a few drops of lemon juice and a pinch of salt.",
+        "Stir well and serve.",
+        "With richer sherry-cask whiskies like Macallan, add a little more lemon to balance the sweetness."
+    ],
+    "image": "the-golden-drama.jpg",
+    "keywords": [
+        "alcoholic",
+        "whisky",
+        "scotch",
+        "pineapple",
+        "ginger",
+        "lemon",
+        "salt",
+        "cold press",
+        "ice"
+    ]
+}
